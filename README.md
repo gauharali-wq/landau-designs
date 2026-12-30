@@ -1,3 +1,3 @@
 # Design-Entwuerfe
 
-Unverbindliche Website-Entwuerfe. Keine offiziellen Websites der genannten Betriebe. Bilder sind KI-generierte Beispiele.
+Unverbindliche Website-Entwuerfe. Keine offiziellen Websites der genannten Betriebe. Bilder: Fotos aus dem Google-Profil des Betriebs, teils KI-generierte Beispiele.
